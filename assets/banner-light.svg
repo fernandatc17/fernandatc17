@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abigail Ticlavilca — Desarrolladora de Software Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F3F0FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#0D1117" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .name { fill: #1F2328; font-size: 54px; font-weight: 700; letter-spacing: -1px; }
+    .hello { fill: #57606A; font-size: 20px; }
+    .role { fill: url(#accent); font-size: 24px; font-weight: 600; }
+    .code { fill: #57606A; font-size: 15px; }
+    .kw { fill: #CF222E; } .str { fill: #0A3069; } .prop { fill: #8250DF; } .num { fill: #0550AE; }
+    .fade { opacity: 0; animation: fade .9s ease-out forwards; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .4s; } .d3 { animation-delay: .7s; } .d4 { animation-delay: 1s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .r { opacity: 0; animation: rotate 12s infinite; }
+    .r2 { animation-delay: 4s; } .r3 { animation-delay: 8s; }
+    @keyframes rotate { 0%, 2% { opacity: 0; } 5%, 30% { opacity: 1; } 33%, 100% { opacity: 0; } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .orb { animation: float 8s ease-in-out infinite; }
+    .orb2 { animation-delay: -4s; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle class="orb" cx="1080" cy="40" r="140" fill="#A78BFA" opacity="0.10"/>
+    <circle class="orb orb2" cx="760" cy="300" r="120" fill="#22D3EE" opacity="0.07"/>
+    <rect x="0" y="296" width="1200" height="4" fill="url(#accent)"/>
+  </g>
+
+  <!-- Left: identity -->
+  <g class="font">
+    <text class="hello fade d1" x="64" y="92">Hola, soy</text>
+    <text class="name fade d2" x="64" y="150">Abigail Ticlavilca</text>
+    <g class="fade d3">
+      <text class="role r r1" x="64" y="196">Desarrolladora de Software Full Stack</text>
+      <text class="role r r2" x="64" y="196">Backend con Java &amp; Spring Boot</text>
+      <text class="role r r3" x="64" y="196">Frontend con React &amp; Next.js</text>
+    </g>
+    <text class="mono code fade d4" x="64" y="244">Lima, Perú  ·  Convierto requerimientos en productos que funcionan</text>
+  </g>
+
+  <!-- Right: code card -->
+  <g transform="translate(780 70)"><g class="fade d4">
+    <rect width="360" height="170" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="20" cy="20" r="5" fill="#FF5F56"/>
+    <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
+    <circle cx="56" cy="20" r="5" fill="#27C93F"/>
+    <text class="mono code" x="250" y="25" font-size="12">abigail.ts</text>
+    <g class="mono code">
+      <text x="20" y="60"><tspan class="kw">const</tspan> <tspan fill="#1F2328">abigail</tspan> = {</text>
+      <text x="40" y="84"><tspan class="prop">stack</tspan>: [<tspan class="str">'Java'</tspan>, <tspan class="str">'TS'</tspan>, <tspan class="str">'SQL'</tspan>],</text>
+      <text x="40" y="108"><tspan class="prop">focus</tspan>: <tspan class="str">'APIs + web apps'</tspan>,</text>
+      <text x="40" y="132"><tspan class="prop">learning</tspan>: <tspan class="kw">true</tspan>,</text>
+      <text x="20" y="156">}<tspan class="caret" fill="#0891B2">▍</tspan></text>
+    </g>
+  </g></g>
+</svg>

@@ -1,0 +1,35 @@
+# Genera github-metrics.svg con lowlighter/metrics (https://github.com/lowlighter/metrics)
+# Requiere el secreto METRICS_TOKEN (ver GUIA.md)
+name: Métricas del perfil
+on:
+  schedule: [{ cron: "0 6 * * *" }]   # todos los días
+  workflow_dispatch:
+  push: { branches: [main], paths: [".github/workflows/metrics.yml"] }
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: fernandatc17
+          filename: github-metrics.svg
+          template: classic
+          config_timezone: America/Lima
+          config_display: large
+          base: header, activity, community, repositories, metadata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: html, css, scss, dockerfile, shell, batchfile, cmake, c++, swift, kotlin, objective-c, ruby, makefile
+          plugin_languages_details: percentage
+          plugin_languages_sections: most-used
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_charts: yes
+          plugin_habits_facts: no
